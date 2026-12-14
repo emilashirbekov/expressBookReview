@@ -1,0 +1,8 @@
+{
+  "name": "express-book-review",
+  "version": "1.0.0",
+  "description": "Express Book Review API for the IBM Node.js assignment",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" },
+  "dependencies": { "axios": "^1.7.9", "express": "^4.21.2" }
+}

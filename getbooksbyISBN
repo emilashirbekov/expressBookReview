@@ -1,0 +1,2 @@
+curl http://localhost:3000/isbn/9780061120084
+{"isbn":"9780061120084","title":"To Kill a Mockingbird","author":"Harper Lee","reviews":{}}

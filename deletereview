@@ -1,0 +1,2 @@
+curl -X DELETE "http://localhost:3000/review/9780061120084?username=alice"
+{"message":"Review deleted successfully","reviews":{}}
