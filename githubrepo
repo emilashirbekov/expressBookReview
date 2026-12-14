@@ -1,4 +1,4 @@
-curl https://api.github.com/repos/YOUR_GITHUB_USERNAME/expressBookReview
+curl https://api.github.com/repos/emilashirbekov/expressBookReview
 Replace YOUR_GITHUB_USERNAME with the username of the public fork. The response must contain:
 "fork": true
 "parent": {"full_name": "ibm-developer-skills-network/expressBookReview"}
